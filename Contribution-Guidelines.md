@@ -14,6 +14,7 @@ Code contributions should adhere to these guidelines:
 * Create a new branch for your changes.
     * Branch names should follow this format: ```###-quick-desc```
     * With ```###``` being the issue number and ```quick-desc``` being a quick description of the issue, typically its name.
+* Newly added code should utilize ```snake_casing```
 * Add a descriptive commit message.
     * Eg. ```Added subprocess to make the adder() function more efficient```
     * Should refer to changes in past tense.
